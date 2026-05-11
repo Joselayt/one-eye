@@ -1,0 +1,11 @@
+opencv-python
+ultralytics
+torch
+sounddevice
+openai-whisper
+pyttsx3
+keyboard
+numpy
+requests
+joblib
+flask

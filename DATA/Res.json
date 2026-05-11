@@ -1,0 +1,79 @@
+{
+  "ninguno": [
+    "No veo personas ni teléfonos.",
+    "Parece que la escena está vacía.",
+    "No logro identificar personas o teléfonos.",
+    "No veo nada relevante frente a mí.",
+    "La cámara no detecta personas ni dispositivos móviles.",
+    "Creo que no hay personas ni teléfonos en la escena.",
+    "No observo actividad en este momento.",
+    "Mi visión no detecta objetos relevantes.",
+    "No puedo encontrar personas ni teléfonos.",
+    "La escena parece despejada."
+  ],
+
+  "persona_singular": [
+    "Veo 1 persona frente a mí.",
+    "Creo que hay una persona en la escena.",
+    "Puedo observar a una persona.",
+    "Detecto una persona cerca de la cámara.",
+    "Parece que hay una persona aquí.",
+    "Estoy viendo a una persona.",
+    "Mi cámara identifica una persona.",
+    "Hay una persona en mi campo de visión.",
+    "Observo movimiento humano frente a mí.",
+    "Creo haber detectado una persona."
+  ],
+
+  "persona_plural": [
+    "Veo {personas} personas frente a mí.",
+    "Creo que hay {personas} personas en la escena.",
+    "Puedo observar a {personas} personas.",
+    "Detecto {personas} personas cerca de la cámara.",
+    "Parece que hay {personas} personas aquí.",
+    "Estoy viendo a {personas} personas.",
+    "Mi cámara identifica {personas} personas.",
+    "Hay {personas} personas en mi campo de visión.",
+    "Observo varias personas frente a mí, exactamente {personas}.",
+    "Creo haber detectado {personas} personas."
+  ],
+
+  "telefono_singular": [
+    "Veo 1 teléfono móvil.",
+    "Creo que hay un teléfono en la escena.",
+    "Puedo observar un dispositivo móvil.",
+    "Detecto un teléfono cerca de la cámara.",
+    "Parece que hay un teléfono aquí.",
+    "Estoy viendo un teléfono móvil.",
+    "Mi cámara identifica un teléfono.",
+    "Hay un teléfono en mi campo de visión.",
+    "Observo un dispositivo móvil frente a mí.",
+    "Creo haber detectado un teléfono."
+  ],
+
+  "telefono_plural": [
+    "Veo {telefonos} teléfonos móviles.",
+    "Creo que hay {telefonos} teléfonos en la escena.",
+    "Puedo observar {telefonos} dispositivos móviles.",
+    "Detecto {telefonos} teléfonos cerca de la cámara.",
+    "Parece que hay {telefonos} teléfonos aquí.",
+    "Estoy viendo {telefonos} teléfonos móviles.",
+    "Mi cámara identifica {telefonos} teléfonos.",
+    "Hay {telefonos} teléfonos en mi campo de visión.",
+    "Observo varios dispositivos móviles, exactamente {telefonos}.",
+    "Creo haber detectado {telefonos} teléfonos."
+  ],
+
+  "ambos": [
+    "Veo {personas} personas y {telefonos} teléfonos.",
+    "Creo que hay {personas} personas usando {telefonos} teléfonos.",
+    "Puedo observar {personas} personas junto a {telefonos} dispositivos móviles.",
+    "Detecto {personas} personas y {telefonos} teléfonos cerca de mí.",
+    "Parece que hay {personas} personas y {telefonos} teléfonos en la escena.",
+    "Estoy viendo {personas} personas con {telefonos} teléfonos móviles.",
+    "Mi cámara identifica {personas} personas y {telefonos} teléfonos.",
+    "Hay {personas} personas y {telefonos} teléfonos en mi campo de visión.",
+    "Observo una escena con {personas} personas y {telefonos} teléfonos.",
+    "Creo haber detectado {personas} personas y {telefonos} teléfonos."
+  ]
+}
